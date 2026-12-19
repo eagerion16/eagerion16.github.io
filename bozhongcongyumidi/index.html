@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>播种从玉米地开始小娥建树_玉米地播种人物故事_小娥建树乡村纪实</title>
+<meta name="description" content="播种从玉米地开始小娥建树，讲述返乡青年小娥在玉米地里播种、育苗、建树护田的完整故事，呈现春播、夏管、秋收与乡村生态恢复的真实记录。">
+<meta name="keywords" content="播种从玉米地开始小娥建树,玉米地播种,小娥建树,乡村纪实,返乡青年,春播">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-dark:#1d4433;
+  --brand-light:#8fbf9f;
+  --accent:#d98b2b;
+  --accent-soft:#f4e2c6;
+  --ink:#1f2a25;
+  --ink-soft:#4a5a52;
+  --line:#dbe4dd;
+  --bg:#f6f9f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,42,37,.08);
+  --shadow-hover:0 14px 34px rgba(31,42,37,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.3px}
+h2{font-size:clamp(1.45rem,1.1vw + 1.15rem,2.1rem)}
+h3{font-size:clamp(1.08rem,.5vw + .95rem,1.35rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:clamp(1rem,.7vw + .8rem,1.25rem);font-weight:800;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:1.35em;height:1.35em;border-radius:50% 50% 50% 0;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;transform:rotate(-45deg)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px}
+.main-nav ul{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:var(--brand-dark)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(29,68,51,.9),rgba(29,68,51,.35))}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.4rem,5vw,4rem);max-width:760px}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,3.2vw + .8rem,3rem);margin-bottom:.6em}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(.95rem,.4vw + .88rem,1.1rem);margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:none;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,139,43,.4)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);transform:translateY(-2px)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.stat{background:var(--card);padding:1.4rem .9rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.35rem,1.6vw + .9rem,2rem);color:var(--brand-dark);font-variant-numeric:tabular-nums}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0}
+.section-head{max-width:720px;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.4rem}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.section-alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Intro grid */
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.intro-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.intro-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .8rem;background:var(--card)}
+.lead{font-size:1.06em;color:var(--ink)}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:var(--brand-dark);font-weight:600;margin:1.2rem 0;
+}
+
+/* Timeline */
+.timeline{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.tl-item{background:var(--card);display:grid;grid-template-columns:110px 1fr;gap:1.2rem;padding:1.1rem 1.2rem;transition:background .2s}
+.tl-item:hover{background:#f2f7f2}
+.tl-date{font-weight:800;color:var(--brand);font-size:.95rem}
+.tl-body h3{margin-bottom:.25em;font-size:1.05rem}
+.tl-body p{margin-bottom:0;font-size:.94rem;color:var(--ink-soft)}
+
+/* Cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e6efe8}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft)}
+.card-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.55rem 0 .9rem}
+.tag{font-size:.75rem;background:var(--accent-soft);color:#8a5410;padding:.15rem .55rem;border-radius:999px;font-weight:600}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  background:none;border:none;cursor:pointer;font-family:inherit;font-size:.85rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;padding:.3rem .5rem;border-radius:8px;transition:background .2s,color .2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{background:#eef4ef;color:var(--brand-dark);outline:none}
+.icon-btn.liked{color:#c0392b;font-weight:700}
+.icon-btn.saved{color:var(--accent);font-weight:700}
+.icon-btn:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.5rem 1rem .5rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;background:var(--card);color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand-light);border-color:var(--brand)}
+.search-wrap::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.no-result{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1.1rem}
+.step{background:var(--card);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);position:relative;transition:box-shadow .25s,transform .25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step-num{
+  font-size:1.9rem;font-weight:800;color:var(--brand-light);line-height:1;display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35em}
+.step p{font-size:.9rem;color:var(--ink-soft);margin-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f7f2}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);padding-bottom:1rem;margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:rgba(255,255,255,.88);margin-bottom:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* Footer */
+.site-footer{background:var(--brand-dark);color:rgba(255,255,255,.82);padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+
+/* Toast & top button */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;
+  padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .intro-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem;border-radius:10px}
+  .tl-item{grid-template-columns:1fr;gap:.35rem}
+  .filter-bar{gap:.45rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"播种从玉米地开始小娥建树",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"播种从玉米地开始小娥建树，记录返乡青年小娥在玉米地里播种、育苗、建树护田的乡村纪实。"
+    },
+    {
+      "@type":"Organization",
+      "name":"小娥建树·玉米地播种计划",
+      "url":"https://www.example.com/",
+      "logo":"https://www.example.com/logo.png",
+      "description":"以玉米地播种为起点，长期记录乡村播种与生态建树实践。",
+      "foundingDate":"2019"
+    },
+    {
+      "@type":"Article",
+      "headline":"播种从玉米地开始，小娥建树的四季记录",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN",
+      "author":{"@type":"Person","name":"小娥"},
+      "description":"从小娥在玉米地播种开始，讲述春播、夏管、秋收与建树护田的完整故事。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="播种从玉米地开始小娥建树 首页">播种从玉米地开始小娥建树</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">播种缘起</a></li>
+        <li><a href="#season">四季田间</a></li>
+        <li><a href="#story">建树纪实</a></li>
+        <li><a href="#guide">播种方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与共建</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=70" alt="清晨阳光下广阔的玉米地，播种从玉米地开始小娥建树的起点" loading="eager">
+    <div class="container">
+      <div class="hero-inner">
+        <span class="hero-tag">乡村播种纪实 · 2026 冬季更新</span>
+        <h1 id="heroTitle">播种从玉米地开始，小娥在田垄间一棵棵建树</h1>
+        <p>在华北的一片丘陵玉米地里，小娥把一粒粒玉米种按行播下，也把一株株树苗栽进田埂与坡地。播种从玉米地开始，建树从一道防风林带起步——这是一份关于土地、时间与耐心的长期记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">阅读建树纪实</a>
+          <a class="btn btn-ghost" href="#guide">查看播种方法</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" role="list" aria-label="播种与建树数据">
+    <div class="stat" role="listitem"><strong>7</strong><span>年持续播种记录</span></div>
+    <div class="stat" role="listitem"><strong>1200+</strong><span>亩玉米地耕作</span></div>
+    <div class="stat" role="listitem"><strong>8.6 万</strong><span>株田埂与坡地树苗</span></div>
+    <div class="stat" role="listitem"><strong>18</strong><span>个共建村庄</span></div>
+  </div>
+
+  <!-- Origin -->
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Origin</span>
+        <h2 id="originTitle">播种缘起：为什么从玉米地开始</h2>
+        <p>小娥的播种从玉米地开始，并非简单的农事安排，而是一次关于土地秩序的重新整理。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p class="lead">2019 年春天，小娥回到村里，接过家中那块坡度不大、土质偏沙的承包地。她先往地里播下玉米种，再沿着田垄和灌溉渠一圈圈栽上杨树、槐树和花椒苗。播种从玉米地开始，建树则从田埂外那一圈环形林带开始。</p>
+          <p>最初的打算很简单：把撂荒两年的地块种起来。但真正下地之后她发现，玉米地边缘的裸土在春天风大时容易起沙，播种沟里的土墒留不住。于是她在田埂东侧打出第一排定植穴，栽下第一批树苗，用树根把表层土固定下来。玉米负责一季的收成，树木负责一年的屏障，播种从玉米地开始，小娥建树也在同一块地里同步展开。</p>
+          <p>几年下来，这片玉米地从单块试验田扩展为 1200 余亩的合作耕地。田埂、坡地、沟渠两侧的树苗累计超过 8.6 万株，周边 18 个村庄的农户陆续加入。她始终强调一件事：不要先谈大工程，先把玉米种按行播好，把田间那条树林带建稳。</p>
+          <div class="quote">“播种从玉米地开始，小娥建树不抢收成，它只是给播种留一条能长起来的边。”</div>
+          <p>这份坚持也改变了村里的耕种节奏。农户开始按垄规划播种间距，留出树荫缓冲带；春季播种前先检查上一年栽下的树苗成活率；秋收之后补播覆盖作物，避免冬春裸土扬尘。播种从玉米地开始，慢慢变成一个可复制、可检查的田间办法。</p>
+        </div>
+        <figure class="intro-figure">
+          <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=900&q=70" alt="小娥在玉米地田埂旁检查刚栽下的树苗与播种沟的土壤湿度" loading="lazy">
+          <figcaption>田埂东侧的树苗定植点，与播种沟保持三米间距。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Season timeline -->
+  <section id="season" class="section-alt" aria-labelledby="seasonTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Calendar</span>
+        <h2 id="seasonTitle">四季田间：播种从玉米地开始的时间表</h2>
+        <p>一整年的时间被切成四段：播种、管护、收获、建树。每一段都有固定动作与检查标准。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">4 月上旬</div>
+          <div class="tl-body">
+            <h3>春播：玉米种下地，树穴同步开挖</h3>
+            <p>地温稳定在 12℃ 以上后开始播种，玉米按 60 厘米行距、25 厘米株距精量点播。播种完成当天，田埂外侧的定植穴同步开挖，穴深 40 厘米，施入腐熟有机肥后回填表土。播种从玉米地开始，树穴位置避开播种轮辙。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">5 月中旬</div>
+          <div class="tl-body">
+            <h3>定植：树苗入土与地块打点</h3>
+            <p>玉米出苗三叶期前后进行树苗定植，选用一年生壮苗，栽后立即浇定根水。每 5 株树苗设置一个滴灌接口，地块按 20 米方格打点标记，方便后续巡田记录小娥建树的成活情况。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">6—7 月</div>
+          <div class="tl-body">
+            <h3>夏管：除草、培土与树荫缓冲</h3>
+            <p>玉米进入拔节期，田间同步进行中耕除草。树苗周围保留直径 80 厘米的净耕区，避免根系竞争。缓冲带内的杂草高度控制在 15 厘米以下，既保墒又防火。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">9 月下旬</div>
+          <div class="tl-body">
+            <h3>秋收：留茬保土与秸秆归田</h3>
+            <p>玉米收获后留 20 厘米高茬，秸秆粉碎还田。收完的地块先不翻耕，趁土壤湿润补播绿肥，让播种从玉米地开始贯穿到秋冬，减少风蚀。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">11—12 月</div>
+          <div class="tl-body">
+            <h3>冬管：涂白防冻与年度盘点</h3>
+            <p>入冬前对全部树苗进行树干涂白、根部培土，记录成活率与病虫害位置。年度盘点确定下一年播种面积与补栽数量，小娥建树的台账在此完成更新。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story / Interaction cards -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Field Notes</span>
+        <h2 id="storyTitle">建树纪实：可以筛选、搜索的田间手记</h2>
+        <p>按主题或关键词查找播种与建树的相关记录，支持点赞与收藏，状态会在本页即时变化。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="手记筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="播种">播种</button>
+        <button class="filter-btn" data-filter="建树">建树</button>
+        <button class="filter-btn" data-filter="护田">护田</button>
+        <div class="search-wrap">
+          <label class="sr-only" for="searchInput">搜索田间手记</label>
+          <input id="searchInput" type="search" placeholder="搜索：播种 / 树苗 / 成活率…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="播种" data-text="春播精量点播 玉米种 行距株距 墒情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=70" alt="玉米播种机在平整地块上开出笔直的播种沟，播种从玉米地开始" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>清沟播种：把墒情留在土里</h3>
+            <p>春季风大，播种沟开得太浅容易失墒。手记记录了小娥把开沟深度调到 5 厘米、播后轻镇压的做法，出苗率由 84% 提升到 93%。</p>
+            <div class="card-tags"><span class="tag">播种</span><span class="tag">春播</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建树" data-text="田埂树苗 定植 防风林 小娥建树">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="田埂外侧成排栽下的幼树苗，形成玉米地防风林带" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>田埂第一排：树苗为什么种在东侧</h3>
+            <p>春季主导风向来自西北，东侧田埂不只是遮风，还能挡住播种扬起的浮土。小娥建树的第一排杨树苗在五个生长季后平均高度达到 6.2 米。</p>
+            <div class="card-tags"><span class="tag">建树</span><span class="tag">防风林</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96">♥ <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="护田" data-text="留茬 秸秆还田 保土 冬春风蚀">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="秋收后玉米地保留高茬，秸秆覆盖地表减少风蚀" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>留二十厘米高茬，冬天少起一层沙</h3>
+            <p>秋收后统一留高茬并粉碎秸秆还田，冬春裸土时段地面粗糙度提高，地块边缘积沙明显减少。播种从玉米地开始，护田动作则延续到整个冬季。</p>
+            <div class="card-tags"><span class="tag">护田</span><span class="tag">保土</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="74">♥ <span>74</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="播种" data-text="出苗率 补种 土壤温度 播种深度">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=700&q=70" alt="农人俯身查看玉米播种后的出苗情况与土壤湿度" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>出苗率盘点：差的那 7% 去哪了</h3>
+            <p>连续三年在出苗后第七天做定点排查，问题集中在播种过深与种肥同沟两处。调整后补种面积从每亩 1.6 平方米降到 0.4 平方米。</p>
+            <div class="card-tags"><span class="tag">播种</span><span class="tag">田间核查</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="63">♥ <span>63</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建树" data-text="树苗成活率 定根水 滴灌 补栽">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=70" alt="新栽树苗旁的滴灌管与湿润的定植穴，用于提高成活率" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>定根水之后：成活率从 71% 到 89%</h3>
+            <p>树苗定植当天浇透定根水，第七天补一次小水，并对歪斜苗培土扶正。滴灌接口按每 5 株一组布置，节水的同时把成活率稳定在 89% 左右。</p>
+            <div class="card-tags"><span class="tag">建树</span><span class="tag">成活率</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="112">♥ <span>112</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="护田" data-text="绿肥 覆盖作物 补播 秋冬">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=70" alt="秋冬季节玉米地补播的绿肥覆盖地表，保护土壤" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>秋冬补播：给玉米地留一层绿色被子</h3>
+            <p>收完玉米立刻补播绿肥，第二年春天翻压入土。土壤有机质提升的同时，小娥建树的树苗越冬土壤水分也更充足，春季成活更稳。</p>
+            <div class="card-tags"><span class="tag">护田</span><span class="tag">绿肥</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="58">♥ <span>58</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有匹配的田间手记，试试“播种”“建树”或“成活率”。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="section-alt" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How to</span>
+        <h2 id="guideTitle">播种与建树方法：五步田间操作指引</h2>
+        <p>面向愿意在自己地块复刻的农户，按顺序执行，先在半亩地上试做。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>查墒定播期</h3>
+          <p>用手抓取 5 厘米土层握团，松手微散即为适宜。地温连续三日稳定在 12℃ 以上再播种，避免过早烂种。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>精量点播</h3>
+          <p>行距 60 厘米、株距 25 厘米，深度 4—5 厘米。种肥分开沟施，播后轻镇压一次，让种子与土壤贴合。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>布置树穴</h3>
+          <p>树穴设在田埂外 3 米处，避开播种轮辙与灌溉渠。穴深 40 厘米，底土与有机肥混合后回填表土。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <h3>定植浇水</h3>
+          <p>选一年生壮苗，栽后当天浇透定根水。第七天补小水一次，对歪苗培土扶正，成活率更有保障。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">05</span>
+          <h3>年度盘点</h3>
+          <p>入冬前统计成活率与病虫害位置，形成台账。播种从玉米地开始，小娥建树依靠每年一次的如实盘点持续下去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于播种时机、树苗选择与田间管理的集中回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播种从玉米地开始，第一步究竟做什么？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先测地温与墒情，再平整地块、划出行距。播种从玉米地开始并非直接撒种，而是先确定行向与密度，让后续的树穴布置和灌溉管线有统一的基准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小娥建树选树苗时有哪些标准？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>基本要求是产地就近、一年生、地径 1.2 厘米以上、根系完整。优先选择耐旱耐瘠的乡土树种，杨、槐、花椒可搭配使用，尽量与玉米地的灌溉节奏相容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">树荫会不会影响玉米产量？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>树穴设在田埂外并保持三米以上间距，胸径较小时树冠投影不进入播种行。持续记录显示，边界行玉米亩产波动控制在 3% 以内，而防风保墒带来的收益更明显。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小面积地块也可以照做吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。先在半亩地内试做一季，重点记录出苗率、成活率与浇水次数。确认方法适配之后，再按每 20 米方格打点的方式扩展。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冬季怎么保证树苗安全越冬？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>入冬前完成树干涂白与根部培土，封冻前浇一次越冬水。留茬覆盖和绿肥也能减少表层土失水，让播种从玉米地开始形成的这套办法在冬天不断档。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入周边村庄的共建？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>提供本地块位置、面积与灌溉条件，由共建团队安排一次现场踏勘。确认后登记播种面积与树苗数量，按年度盘点记录成活数据。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把播种与建树带到你的地块</h2>
+          <p>2027 年春季共建登记已启动，面向华北丘陵地区开放 30 个地块名额。播种从玉米地开始，小娥建树希望你从一块地、一季收成做起。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>播种从玉米地开始小娥建树</h3>
+        <p>长期记录乡村播种与生态建树实践，以玉米地播种为起点，逐步形成可复制的田间办法。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#origin">播种缘起</a></li>
+          <li><a href="#season">四季田间</a></li>
+          <li><a href="#story">建树纪实</a></li>
+          <li><a href="#guide">播种方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><a href="#guide">玉米地播种</a></li>
+          <li><a href="#story">小娥建树</a></li>
+          <li><a href="#season">乡村播种纪实</a></li>
+          <li><a href="#faq">树苗成活率</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与共建</h3>
+        <ul>
+          <li><a href="#join">共建登记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 播种从玉米地开始小娥建树 · 田间记录站</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 当前锚点高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 140, cur = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', cur && a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var numEl = like.querySelector('span');
+      var n = parseInt(like.dataset.count, 10);
+      if(like.classList.toggle('liked')){
+        n++; like.dataset.count = n; numEl.textContent = n;
+        showToast('已点赞这条田间手记');
+      } else {
+        n--; like.dataset.count = n; numEl.textContent = n;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，可在本页随时查看' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var textOk = !kw || (card.dataset.text + ' ' + card.textContent).toLowerCase().indexOf(kw) !== -1;
+      var vis = catOk && textOk;
+      card.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '';
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '';
+      } else {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  var shareBtn = document.getElementById('shareBtn');
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, fallbackCopy);
+    } else { fallbackCopy(); }
+    function fallbackCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  copyBtn.addEventListener('click', copyLink);
+
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: '播种从玉米地开始小娥建树_玉米地播种人物故事',
+      text: '播种从玉米地开始，小娥在田垄间一棵棵建树，这是一份乡村播种与建树纪实。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('感谢分享');
+      }).catch(function(){ copyLink(); });
+    } else {
+      copyLink();
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
